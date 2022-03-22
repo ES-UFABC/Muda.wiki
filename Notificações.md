@@ -65,18 +65,17 @@ public class DummyListener {
 
 Assim, há a injeção do _AsyncMessageService_ que é um serviço genérico para envio de notificações e que possui a implementação para envio de emails na classe _EmailService_.
 
-A variável _context_ é um mapa que armazena as variáveis que serão injetadas no template html por intermédio do _Thymeleaf_, conforme detalhado adiante.
+A variável _context_ é um mapa que armazena as variáveis que serão injetadas no template _html_ por intermédio do _Thymeleaf_, conforme detalhado adiante.
 
-O atributo _templateName_ representa o template .html que será usado e a cada novo template deve ser criado um enum para evitar que seja _hard-coded_.
+O atributo _templateName_ representa o template _.html_ que será usado e a cada novo template deve ser criado um enum para evitar que seja _hard-coded_.
 
-O atributo _from_ representa o email do remetente, também deve ser usado a partir de uma classe de constantes ou configuração.
+O atributo _from_ representa o _email_ do remetente, também deve ser usado a partir de uma classe de constantes ou configuração.
 
 - O corpo do email é um arquivo _html_ com mecanismo de template definido pelo _Thymeleaf_, de modo que sua criação deve ser em _
 Muda/backend/agricultura-familiar/src/main/resources/templates/_ para que seja automaticamente detectado sem nenhuma configuração adicional, assim um arquivo de exemplo é definido da seguinte maneira:
 
 ```html
-<!DOCTYPE html
-    PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns:th="http://www.thymeleaf.org">
 
 <head>
