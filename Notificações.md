@@ -71,8 +71,8 @@ O atributo _templateName_ representa o template _.html_ que será usado e a cada
 
 O atributo _from_ representa o _email_ do remetente, também deve ser usado a partir de uma classe de constantes ou configuração.
 
-- O corpo do email é um arquivo _html_ com mecanismo de template definido pelo _Thymeleaf_, de modo que sua criação deve ser em _
-Muda/backend/agricultura-familiar/src/main/resources/templates/_ para que seja automaticamente detectado sem nenhuma configuração adicional, assim um arquivo de exemplo é definido da seguinte maneira:
+- O corpo do email é um arquivo _html_ com mecanismo de template definido pelo _Thymeleaf_, de modo que sua criação deve ser em 
+_Muda/backend/agricultura-familiar/src/main/resources/templates/_ para que seja automaticamente detectado sem nenhuma configuração adicional, assim um arquivo de exemplo é definido da seguinte maneira:
 
 ```html
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
