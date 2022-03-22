@@ -6,4 +6,4 @@ Engenharia de Software 2022 - Q1
 
 
 ### Documentações
-- [*Envio de Email*](https://github.com/ES-UFABC/Muda/wiki/email)
+- [*Envio de Email*](https://github.com/ES-UFABC/Muda/wiki/notificações)
