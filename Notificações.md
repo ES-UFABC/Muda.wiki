@@ -42,6 +42,7 @@ public class DummyEvent {
 @Component
 public class DummyListener {
     private final AsyncMessageService<Email> asyncMessageService;
+    private final EmailProperties emailProperties;
 
     @EventListener
     @Async
@@ -54,12 +55,15 @@ public class DummyListener {
             .subject("testEmail")
             .variables(context)
             .to(to)
-            .from("muda.es.soft.suporte@gmail.com")            
+            .from(emailProperties.getUsername())
             .templateName(TemplateType.REGISTRATION_PRODUTOR)
             .build(); 
                      
-            asyncMessageService.sendMessage(email); 
+            asyncMessageService.sendMessage(email);
+            
     }
+    
+}
 
 ```
 
